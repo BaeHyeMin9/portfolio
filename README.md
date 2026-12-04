@@ -11,6 +11,7 @@
 | 프로젝트 | 분류 | 구현하며 배운 점 |
 | --- | --- | --- |
 | [자기소개서](https://baehyemin9.github.io/Cover_letter/) | 웹사이트 | 시맨틱 태그로 자기소개 글의 구조를 잡고 CSS로 꾸몄습니다. |
+| [스터디 모집](https://baehyemin9.github.io/Study_Group/) | 웹사이트 | 스터디 신청 폼을 구성하고 입력 이벤트를 처리했습니다. |
 | [카페 랜딩 페이지](https://baehyemin9.github.io/cafe_ondo/) | 웹사이트 | 메뉴 가격표와 신청 폼을 한 페이지에 배치하고, 상단 메뉴로 원하는 구역에 이동하도록 했습니다. |
 | [숫자 맞추기 게임](https://baehyemin9.github.io/random-number-guessing-game/) | 게임 | 1부터 100 사이의 수를 뽑고, 추측할 때마다 남은 기회를 한 번씩 줄였습니다. |
 | [할 일 목록](https://baehyemin9.github.io/todo-list/) | 앱 | 할 일을 배열로 관리하고, 항목을 추가하거나 완료하면 남은 개수를 갱신했습니다. |
@@ -19,6 +20,7 @@
 | [행운 뽑기](https://baehyemin9.github.io/lucky-draw/) | 앱 | 버튼을 누르면 무작위로 뽑은 결과를 화면에 표시했습니다. |
 | [명함 만들기](https://baehyemin9.github.io/business-card-maker/) | 웹사이트 | 입력한 정보를 명함 형태로 배치하는 연습을 했습니다. |
 | [행맨 게임](https://baehyemin9.github.io/hangman-game/) | 게임 | 입력한 글자가 단어에 포함되어 있는지 확인하는 로직을 작성했습니다. |
+| [포트폴리오](https://portfolio-seven-theta-58.vercel.app/) | 웹사이트 | 프로젝트 정보를 카드로 표시하고, 분류별로 골라 볼 수 있게 했습니다. |
 
 ## 포트폴리오를 만든 방법
 

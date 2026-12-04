@@ -29,6 +29,12 @@ const projects = [
       url: 'https://baehyemin9.github.io/Cover_letter/' 
    },
    {date: '2026.10', tech : 'HTML, CSS, JavaScript',
+      title: '스터디 모집', type: '웹사이트',
+      summary: ' 스터디 그룹을 모집하는 페이지입니다.',
+      learn : '폼 구성, 이벤트 처리',
+      url: 'https://baehyemin9.github.io/Study_Group/' 
+   },
+   {date: '2026.10', tech : 'HTML, CSS, JavaScript',
       title: '카페 렌딩 페이지', type: '웹사이트',
       summary: ' 가상 카페의 오픈 안내 페이지 입니다. 메뉴 가격표와 신청 폼이 있습니다.',
       learn : '섹션 구성, 앵커 메뉴',
@@ -75,6 +81,12 @@ const projects = [
       summary: '단어를 맞추는 행맨 게임입니다.',
       learn : '문자열 처리, 이벤트 처리',
       url: 'https://baehyemin9.github.io/hangman-game/' 
+   },
+   {date: '2026.12', tech : 'HTML, CSS, JavaScript',
+      title: '포트폴리오', type: '웹사이트',
+      summary: '나의 프로젝트를 한곳에 모아 보여 주는 포트폴리오 페이지입니다.',
+      learn : '레이아웃 구성, 카드 UI, 링크 처리',
+      url: 'https://portfolio-seven-theta-58.vercel.app/' 
    },
    
 ]
